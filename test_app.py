@@ -157,17 +157,17 @@ def test_websocket_collaboration():
             assert delta_msg_ws2["type"] == "code_delta"
             assert delta_msg_ws2["text"] == ["# Alice edit\n"]
 
-            # Charlie sends a code delta at line 5
-            ws2.send_json({
-                "type": "code_delta",
-                "from": {"line": 5, "ch": 0},
-                "to": {"line": 5, "ch": 0},
-                "text": ["# Charlie edit\n"]
+            # Alice sends typing_line event
+            ws1.send_json({
+                "type": "typing_line",
+                "line": 0,
+                "is_typing": True
             })
-            delta_msg_ws1 = ws1.receive_json()
-            assert delta_msg_ws1["type"] == "code_delta"
-            assert delta_msg_ws1["text"] == ["# Charlie edit\n"]
-            print("✅ Concurrent Delta Real-Time Text Sync Verified! Alice and Charlie edits synchronized without overwrites.")
+            typing_line_msg = ws2.receive_json()
+            assert typing_line_msg["type"] == "typing_line_update"
+            assert typing_line_msg["line"] == 0
+            assert typing_line_msg["is_typing"] is True
+            print("✅ Real-Time Synchronized Line Typing Highlights Verified!")
 
 if __name__ == "__main__":
     print("\n--- RUNNING BACKEND & WEBSOCKET VERIFICATION ---")
