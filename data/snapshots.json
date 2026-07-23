@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1784780510468,
+    "timestamp": "2026-07-23 16:21:50",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784780164557,
+    "timestamp": "2026-07-23 16:16:04",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784780150824,
+    "timestamp": "2026-07-23 16:15:50",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784780138735,
+    "timestamp": "2026-07-23 16:15:38",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784779566362,
+    "timestamp": "2026-07-23 16:06:06",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784779405985,
+    "timestamp": "2026-07-23 16:03:25",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784778887061,
+    "timestamp": "2026-07-23 15:54:47",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784778857546,
+    "timestamp": "2026-07-23 15:54:17",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784778418563,
+    "timestamp": "2026-07-23 15:46:58",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784777337921,
+    "timestamp": "2026-07-23 15:28:57",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784777130824,
+    "timestamp": "2026-07-23 15:25:30",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784777122267,
+    "timestamp": "2026-07-23 15:25:22",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  }
+]

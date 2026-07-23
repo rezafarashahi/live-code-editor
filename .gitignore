@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/

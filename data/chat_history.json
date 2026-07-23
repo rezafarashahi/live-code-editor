@@ -1,0 +1,358 @@
+[
+  {
+    "id": 1784779023777,
+    "timestamp": "15:57",
+    "sender_id": "client_uxwmt3629",
+    "sender": "Lecturer",
+    "color": "#00BCD4",
+    "target": "group",
+    "text": "Hi all"
+  },
+  {
+    "id": 1784779030630,
+    "timestamp": "15:57",
+    "sender_id": "client_wz8me1v70",
+    "sender": "Harman",
+    "color": "#009688",
+    "target": "group",
+    "text": "hello"
+  },
+  {
+    "id": 1784779042325,
+    "timestamp": "15:57",
+    "sender_id": "client_ba4ukyf1e",
+    "sender": "Dharminder",
+    "color": "#FF5722",
+    "target": "group",
+    "text": "got it"
+  },
+  {
+    "id": 1784779048463,
+    "timestamp": "15:57",
+    "sender_id": "client_8mh8cf8nx",
+    "sender": "Emma",
+    "color": "#FF9800",
+    "target": "group",
+    "text": "#Emma"
+  },
+  {
+    "id": 1784779049202,
+    "timestamp": "15:57",
+    "sender_id": "client_wz8me1v70",
+    "sender": "Harman",
+    "color": "#009688",
+    "target": "Lecturer",
+    "text": "hlo",
+    "read_by": [
+      "Harman",
+      "Lecturer"
+    ]
+  },
+  {
+    "id": 1784779063214,
+    "timestamp": "15:57",
+    "sender_id": "client_ba4ukyf1e",
+    "sender": "Dharminder",
+    "color": "#FF5722",
+    "target": "Lecturer",
+    "text": "hello",
+    "read_by": [
+      "Dharminder",
+      "Lecturer"
+    ]
+  },
+  {
+    "id": 1784779074151,
+    "timestamp": "15:57",
+    "sender_id": "client_zkqw937so",
+    "sender": "Ian",
+    "color": "#3F51B5",
+    "target": "group",
+    "text": "#Ian"
+  },
+  {
+    "id": 1784779084093,
+    "timestamp": "15:58",
+    "sender_id": "client_sr4s0u8ew",
+    "sender": "hacker meets developer",
+    "color": "#4CAF50",
+    "target": "group",
+    "text": "#Hacker in the Lobby"
+  },
+  {
+    "id": 1784779086438,
+    "timestamp": "15:58",
+    "sender_id": "client_8mh8cf8nx",
+    "sender": "Emma",
+    "color": "#FF9800",
+    "target": "Lecturer",
+    "text": "hello"
+  },
+  {
+    "id": 1784779117486,
+    "timestamp": "15:58",
+    "sender_id": "client_ba4ukyf1e",
+    "sender": "Dharminder",
+    "color": "#FF5722",
+    "target": "Harman",
+    "text": "zhlo",
+    "read_by": [
+      "Harman",
+      "Dharminder"
+    ]
+  },
+  {
+    "id": 1784779799355,
+    "timestamp": "16:09",
+    "sender_id": "client_2z8qdnhbv",
+    "sender": "Emma",
+    "color": "#2196F3",
+    "target": "group",
+    "text": "i wrote the print"
+  },
+  {
+    "id": 1784779800587,
+    "timestamp": "16:10",
+    "sender_id": "client_2z8qdnhbv",
+    "sender": "Emma",
+    "color": "#2196F3",
+    "target": "group",
+    "text": "thingy"
+  },
+  {
+    "id": 1784779809130,
+    "timestamp": "16:10",
+    "sender_id": "client_7nac0jgtz",
+    "sender": "Harman",
+    "color": "#00BCD4",
+    "target": "group",
+    "text": "Add a direct messaging feature to the chat section with the following requirements:  ### 1. Direct-message notifications  When User A sends a direct message to User B, User B should receive a notification containing:  * The sender\u2019s name. * A preview of the message. * If the message contains five words or fewer, show the complete message. * If the message contains more than five words, show only the first five words followed by an ellipsis (`...`).  Example:  **John:** My name is Harman  For a longer message:  **John:** My name is Harman and...  The notification must be clickable. When the recipient clicks it, the application should open the corresponding direct-message conversation with that sender.  ### 2. Direct-message sidebar  Add a separate direct-message column/sidebar similar to Discord.  The sidebar should:  * Display all users with whom the current user has an existing direct-message conversation. * Show each user\u2019s profile picture, username, and online/offline status. * Display an unread-message indicator or unread count. * Sort conversations by the most recently received or sent message. * Highlight the currently selected conversation. * Open the selected direct-message chat when a conversation is clicked. * Be responsive and collapsible on smaller screens.  ### 3. Message behaviour  * New messages should appear in real time without refreshing the page. * Opening a conversation should mark its unread messages as read. * Clicking a notification should open the correct conversation and scroll to the newest unread message. * Do not create duplicate direct-message conversations between the same two users. * Store notification and read/unread status so they remain correct after the page is refreshed."
+  },
+  {
+    "id": 1784780129848,
+    "timestamp": "16:15",
+    "sender_id": "client_qesyfc1ef",
+    "sender": "hacker meets developer",
+    "color": "#9C27B0",
+    "target": "group",
+    "text": "hacker meets developer",
+    "read_by": [
+      "hacker meets developer"
+    ]
+  },
+  {
+    "id": 1784780138744,
+    "timestamp": "16:15",
+    "sender_id": "client_test_1",
+    "sender": "Alice",
+    "color": "#FF5722",
+    "target": "group",
+    "text": "Hello class!",
+    "read_by": [
+      "Alice"
+    ]
+  },
+  {
+    "id": 1784780138745,
+    "timestamp": "16:15",
+    "sender_id": "client_test_1",
+    "sender": "Alice",
+    "color": "#FF5722",
+    "target": "Guest_Charlie",
+    "text": "Private question for Charlie",
+    "read_by": [
+      "Alice",
+      "Guest_Charlie"
+    ]
+  },
+  {
+    "id": 1784780236114,
+    "timestamp": "16:17",
+    "sender_id": "client_hfv9egq4y",
+    "sender": "Lecturer",
+    "color": "#9C27B0",
+    "target": "group",
+    "text": "Prompt: Responsive Adjustable Side Chat Panel  Create a modern, production-ready resizable side chat panel for my web application. The design should be clean, fast, and responsive.  Requirements  Build a side chat panel that:  Is fixed to the right side of the screen. Can be opened and closed with a smooth animation. Can be resized by dragging its left border. Users can adjust the width between 320px and 700px. The width should be remembered (using localStorage) so it stays the same after refreshing the page. On mobile devices (<768px), it should automatically become a full-screen drawer instead of a resizable panel. The panel should never overlap browser UI or create horizontal scrolling. Layout  The panel should contain:  Header  Chat title Online status indicator Minimize button Close button  Messages Area  Scrollable conversation Auto-scroll to newest message User messages aligned right AI messages aligned left Timestamps Typing indicator Loading animation  Input Area  Auto-growing textarea Send button Attachment button (optional) Enter = Send Shift + Enter = New line Resizable Behaviour  Implement a professional drag-to-resize experience:  Resize handle should be visible on hover. Cursor changes to col-resize. Width updates in real time while dragging. Smooth animations. Prevent accidental text selection while resizing. Respect min/max width. Store width in localStorage. Responsive Behaviour  Desktop:  Default width: 420px Adjustable: 320\u2013700px  Tablet:  Default width: 380px  Mobile:  Full-screen overlay No resizing Swipe or button to close UI/UX  Use a modern glassmorphism/minimal design:  Rounded corners Soft shadow Blur background Light/Dark mode support Smooth 60fps animations Professional spacing Accessible keyboard navigation ARIA labels Focus states Performance Lazy load when first opened. Resize without lag. Avoid unnecessary re-renders. Use CSS transitions where possible. Optimize for React. Technical Requirements React + TypeScript Tailwind CSS Framer Motion for animations Clean component architecture Custom hook for resizing Fully responsive Reusable component Well-commented code Extra Features Remember open/closed state. Remember panel width. ESC key closes the panel. Click outside closes on mobile. Optional unread message badge. Smooth opening/closing animation. Dark mode support. Works in Chrome, Edge, Safari, and Firefox.",
+    "read_by": [
+      "Lecturer"
+    ]
+  },
+  {
+    "id": 1784780312070,
+    "timestamp": "16:18",
+    "sender_id": "client_x5pglypce",
+    "sender": "Harman",
+    "color": "#FF5722",
+    "target": "Lecturer",
+    "text": "hlo",
+    "read_by": [
+      "Harman",
+      "Lecturer"
+    ]
+  },
+  {
+    "id": 1784780369040,
+    "timestamp": "16:19",
+    "sender_id": "client_x5pglypce",
+    "sender": "Harman",
+    "color": "#FF5722",
+    "target": "Lecturer",
+    "text": "hlo",
+    "read_by": [
+      "Harman",
+      "Lecturer"
+    ]
+  },
+  {
+    "id": 1784780375053,
+    "timestamp": "16:19",
+    "sender_id": "client_hfv9egq4y",
+    "sender": "hacker meets developer",
+    "color": "#8BC34A",
+    "target": "Lecturer",
+    "text": "hi sir",
+    "read_by": [
+      "hacker meets developer",
+      "Lecturer"
+    ]
+  },
+  {
+    "id": 1784780444571,
+    "timestamp": "16:20",
+    "sender_id": "client_fkywjmm8w",
+    "sender": "Charlie",
+    "color": "#673AB7",
+    "target": "Harman",
+    "text": "Hello",
+    "read_by": [
+      "Charlie",
+      "Harman"
+    ]
+  },
+  {
+    "id": 1784780455258,
+    "timestamp": "16:20",
+    "sender_id": "client_a8qi6iys3",
+    "sender": "Emma",
+    "color": "#795548",
+    "target": "Charlie",
+    "text": "ttttttt",
+    "read_by": [
+      "Emma",
+      "Charlie"
+    ]
+  },
+  {
+    "id": 1784780473473,
+    "timestamp": "16:21",
+    "sender_id": "client_m5cxxjbs1",
+    "sender": "Frank",
+    "color": "#2196F3",
+    "target": "Emma",
+    "text": "test",
+    "read_by": [
+      "Frank",
+      "Emma"
+    ]
+  },
+  {
+    "id": 1784780474787,
+    "timestamp": "16:21",
+    "sender_id": "client_m5cxxjbs1",
+    "sender": "Frank",
+    "color": "#2196F3",
+    "target": "Emma",
+    "text": "test",
+    "read_by": [
+      "Frank",
+      "Emma"
+    ]
+  },
+  {
+    "id": 1784780580191,
+    "timestamp": "16:23",
+    "sender_id": "client_65nvzkub7",
+    "sender": "komal",
+    "color": "#E91E63",
+    "target": "group",
+    "text": "Redesign the existing interface to improve the overall user experience while maintaining the current theme, branding, color palette, typography, and functionality. Increase the size of the chat section so that it occupies approximately 30\u201340% of the available screen space, making conversations more visible and comfortable to read without overwhelming the rest of the interface. Expand both the width and height of the chat window to display more messages at once, reducing the need for frequent scrolling.",
+    "read_by": [
+      "komal"
+    ]
+  },
+  {
+    "id": 1784780598789,
+    "timestamp": "16:23",
+    "sender_id": "client_x5pglypce",
+    "sender": "Harman",
+    "color": "#FF5722",
+    "target": "Dharminder",
+    "text": "like when the user is writing some in a line that line show the colour of the user it show at opacity",
+    "read_by": [
+      "Harman",
+      "Dharminder"
+    ]
+  },
+  {
+    "id": 1784780625265,
+    "timestamp": "16:23",
+    "sender_id": "client_9wu79fvjl",
+    "sender": "Dharminder",
+    "color": "#9C27B0",
+    "target": "Lecturer",
+    "text": "like when the user is writing some in a line that line show the colour of the user it show at opacity",
+    "read_by": [
+      "Dharminder",
+      "Lecturer"
+    ]
+  },
+  {
+    "id": 1784780652447,
+    "timestamp": "16:24",
+    "sender_id": "client_9wu79fvjl",
+    "sender": "Dharminder",
+    "color": "#9C27B0",
+    "target": "Lecturer",
+    "text": "Each code snippet must store the creator's user ID and display name. Only the creator of a code snippet or a user with the \"Lecturer\" role may edit it; all other users should have read-only access. Enforce these permissions on both the frontend and backend. Additionally, when a user hovers over a code snippet, display a small tooltip showing \"Created by: <creator's name>\".",
+    "read_by": [
+      "Dharminder",
+      "Lecturer"
+    ]
+  },
+  {
+    "id": 1784780692984,
+    "timestamp": "16:24",
+    "sender_id": "client_9wu79fvjl",
+    "sender": "Dharminder",
+    "color": "#9C27B0",
+    "target": "group",
+    "text": "Each code snippet must store the creator's user ID and display name. Only the creator of a code snippet or a user with the \"Lecturer\" role may edit it; all other users should have read-only access. Enforce these permissions on both the frontend and backend. Additionally, when a user hovers over a code snippet, display a small tooltip showing \"Created by: <creator's name>\".",
+    "read_by": [
+      "Dharminder"
+    ]
+  },
+  {
+    "id": 1784780827167,
+    "timestamp": "16:27",
+    "sender_id": "client_x0c0puiu8",
+    "sender": "Harman",
+    "color": "#00BCD4",
+    "target": "Charlie",
+    "text": "yo",
+    "read_by": [
+      "Harman"
+    ]
+  },
+  {
+    "id": 1784780850806,
+    "timestamp": "16:27",
+    "sender_id": "client_9wu79fvjl",
+    "sender": "Dharminder",
+    "color": "#9C27B0",
+    "target": "group",
+    "text": "hen a user is actively typing on a line, highlight that entire line using the user's assigned color at approximately 20% opacity so other participants can see where they are working in real time. The highlight should disappear shortly after the user stops typing. If multiple users are editing simultaneously, display each user's line with their own color. Optionally, show the user's name at the end of the highlighted line or on hover. Ensure the feature is synchronized across all connected clients with minimal latency.",
+    "read_by": [
+      "Dharminder"
+    ]
+  }
+]
