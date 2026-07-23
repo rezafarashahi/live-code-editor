@@ -1,5 +1,19 @@
 [
   {
+    "id": 1784782516183,
+    "timestamp": "2026-07-23 16:55:16",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
+    "id": 1784782498743,
+    "timestamp": "2026-07-23 16:54:58",
+    "label": "Test Lesson 1",
+    "code": "print('snapshot test')",
+    "author": "Lecturer"
+  },
+  {
     "id": 1784781497885,
     "timestamp": "2026-07-23 16:38:17",
     "label": "Test Lesson 1",

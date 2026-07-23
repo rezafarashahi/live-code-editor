@@ -1,4 +1,4 @@
 {
-  "code": "\n# Hacker in the lobby Now, No need to worry\n\nprint(\"Hello World\")\n\n\n\nvs\nzEach code snippet must store the creator's user ID and display name. Only the creator of a code snippet or a user with the \"Lecturer\" role may edit it; all other users should have read-only access. Enforce these permissions on both the frontend and backend. Additionally, when a user hovers over a code snippet, display a small tooltip showing \"Created by: <creator's name>\".\n# ^ who wrote this - Emma 2026\n\n",
+  "code": "print('snapshot test')",
   "language": "python"
 }

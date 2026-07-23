@@ -169,6 +169,16 @@ def test_websocket_collaboration():
             assert typing_line_msg["is_typing"] is True
             print("✅ Real-Time Synchronized Line Typing Highlights Verified!")
 
+            # Alice (Lecturer mode test) toggles permission mode to open
+            ws1.send_json({
+                "type": "toggle_permission_mode",
+                "mode": "open"
+            })
+            perm_msg = ws2.receive_json()
+            assert perm_msg["type"] == "permission_mode_updated"
+            assert perm_msg["permission_mode"] == "open"
+            print("✅ Lecturer Global Permission Toggle (Restricted vs Open Mode) Verified!")
+
 if __name__ == "__main__":
     print("\n--- RUNNING BACKEND & WEBSOCKET VERIFICATION ---")
     test_local_ip_and_qr()

@@ -404,5 +404,55 @@
       "Alice",
       "Guest_Charlie"
     ]
+  },
+  {
+    "id": 1784782498753,
+    "timestamp": "16:54",
+    "sender_id": "client_test_1",
+    "sender": "Alice",
+    "color": "#FF5722",
+    "target": "group",
+    "text": "Hello class!",
+    "read_by": [
+      "Alice"
+    ]
+  },
+  {
+    "id": 1784782498754,
+    "timestamp": "16:54",
+    "sender_id": "client_test_1",
+    "sender": "Alice",
+    "color": "#FF5722",
+    "target": "Guest_Charlie",
+    "text": "Private question for Charlie",
+    "read_by": [
+      "Alice",
+      "Guest_Charlie"
+    ]
+  },
+  {
+    "id": 1784782516194,
+    "timestamp": "16:55",
+    "sender_id": "client_test_1",
+    "sender": "Alice",
+    "color": "#FF5722",
+    "target": "group",
+    "text": "Hello class!",
+    "read_by": [
+      "Alice"
+    ]
+  },
+  {
+    "id": 1784782516195,
+    "timestamp": "16:55",
+    "sender_id": "client_test_1",
+    "sender": "Alice",
+    "color": "#FF5722",
+    "target": "Guest_Charlie",
+    "text": "Private question for Charlie",
+    "read_by": [
+      "Alice",
+      "Guest_Charlie"
+    ]
   }
 ]
